@@ -20,10 +20,10 @@
 		<?php endif; ?>
 
 		<form method="post" action="<?= site_url('auth/login') ?>">
-			<!-- <div class="form-group">
+			<div class="form-group">
 				<label>Email</label>
 				<input type="email" name="email" class="form-control" required>
-			</div> -->
+			</div>
 			<div class="form-group">
 				<label>User</label>
 				<input type="text" name="text" class="form-control" required>
